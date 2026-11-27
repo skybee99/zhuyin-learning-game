@@ -39,3 +39,9 @@
 ## 2026-11-09 候選版本資料與交付原則
 
 V2.0.0 是待驗證的開發候選。保留舊資料原始位元組，匿名角色資料寫入獨立本機鍵；IndexedDB 用於答題與設施券交易。匯入須先預覽差異、建立並讀回 PRE 快照、經家長確認；本輪套用範圍限進度與本機字庫，券交易及課程僅快照匯出。正式教材缺內頁時維持 WAITING_FOR_SOURCE。真機驗收、CI、發布與歷史公開識別資料狀態均由最終報告分別列示，不可由版本號推定。
+
+<!-- DAVID-DOT-DRIVE-20261127 BEGIN -->
+## DOT acceptance evidence
+
+For any DOT-assisted acceptance, archive the report, original evidence and related acceptance data in the project owner's authorized Google Drive. Organize by project and date or run, verify the uploaded files, and link the evidence index in the acceptance handoff. Follow the project's existing access and sensitive-data rules.
+<!-- DAVID-DOT-DRIVE-20261127 END -->
